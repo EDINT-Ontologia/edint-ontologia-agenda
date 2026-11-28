@@ -112,6 +112,7 @@
                 <rdfs:label xml:lang="en">Infrastructure (edintinf)</rdfs:label>
             </rdf:Description>
         </widoco:vocabularyLabel>
+        <dcterms:replaces rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/cultura-ocio/agenda"/>
     </owl:Ontology>
     <foaf:Organization rdf:about="https://oeg.fi.upm.es/">
         <foaf:name>Ontology Engineering Group, UPM</foaf:name>

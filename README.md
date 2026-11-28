@@ -33,6 +33,14 @@ El repositorio debe contener (al menos) las siguientes carpetas
 | **requirements/** | Contiene todos los documentos utilizados para definir los requisitos de la ontología: ejemplos de datos, preguntas de competencia, requisitos funcionales, casos de uso, etc. |
 | **shapes/** | Contiene las restricciones SHACL utilizadas para validar datos respecto a la ontología.  |
 
+## Relación con ontologías anteriores (Relationship with previous ontologies)
+
+Esta ontología sustituye a la ontología `http://vocab.linkeddata.es/datosabiertos/def/cultura-ocio/agenda`, desarrollada en el proyecto OpenCityData (repositorio [opencitydata/cultura-ocio-agenda-eventos-actividades](https://github.com/opencitydata/cultura-ocio-agenda-eventos-actividades)). La ontología anterior está deprecada: sus ficheros la marcan con `owl:deprecated` e indican, término a término, el término de esta ontología que lo sustituye (`dcterms:isReplacedBy`) o el más próximo (`rdfs:seeAlso`). Su URI se mantiene por compatibilidad, pero los datos nuevos deben usar esta ontología.
+
+La ontología anterior (versión 1.0 de 2015, elaborada en un grupo de trabajo de AENOR, y la versión candidata 1.1) se ha rediseñado sobre schema.org.
+
+*This ontology supersedes the deprecated ontology `http://vocab.linkeddata.es/datosabiertos/def/cultura-ocio/agenda`; the old one keeps its IRIs for backwards compatibility.*
+
 ## Mantenimiento del proyecto (Project maintenance) 
 
 Para manejar las incidencias o mejoras sugeridas con respecto a la ontología, recomendamos seguir las guías proporcionadas en ([Issues Management](./ISSUES.md)) para generar una incidencia.
