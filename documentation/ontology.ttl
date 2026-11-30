@@ -23,6 +23,7 @@
                                <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
                                <http://purl.org/dc/terms/modified> "2026-09-17"^^xsd:date ;
                                <http://purl.org/dc/terms/publisher> _:genid5 ;
+                               <http://purl.org/dc/terms/replaces> <http://vocab.linkeddata.es/datosabiertos/def/cultura-ocio/agenda> ;
                                <http://purl.org/dc/terms/title> "EDINT Event Agenda Ontology"@en ,
                                                                 "Ontología EDINT de Agenda de Eventos"@es ;
                                <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintagenda" ;
@@ -139,6 +140,10 @@ _:genid9 rdfs:label "Territorio (esadm)"@es ,
 
 ###  http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/title
