@@ -44,7 +44,7 @@
     sh:name "Creative work"@en,
         "Trabajo creativo"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/CreativeWork> .
+    sh:targetClass <https://schema.org/CreativeWork> .
 
 <https://astrea.linkeddata.es/shapes#2a5638bb60ea2b6cc9dad6b050cc0c9e> a sh:NodeShape ;
     rdfs:label "Provincia"@es ;
@@ -258,7 +258,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
     sh:name "Postal address"@en,
         "Dirección postal"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/PostalAddress> .
+    sh:targetClass <https://schema.org/PostalAddress> .
 
 <https://astrea.linkeddata.es/shapes#b29c323cc06e9c6c8210c13b868f65d7> a sh:NodeShape ;
     rdfs:label "Barrio"@es ;
@@ -358,7 +358,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
     sh:name "Organization"@en,
         "Organización"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/Organization> .
+    sh:targetClass <https://schema.org/Organization> .
 
 <https://astrea.linkeddata.es/shapes#ffeaf0d3664c31215f614a64f5bb45a5> a sh:NodeShape ;
     rdfs:label "Concept"@en ;
@@ -525,7 +525,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
         "organizedBy"@en,
         "Relación entre el evento y la organización que lo gestiona."@es,
         "organizadoPor"@es ;
-    sh:class <http://schema.org/Organization> ;
+    sh:class <https://schema.org/Organization> ;
     sh:description "Relationship between the event and the organization that manages it."@en,
         "Relación entre el evento y la organización que lo gestiona."@es ;
     sh:name "organizedBy"@en,

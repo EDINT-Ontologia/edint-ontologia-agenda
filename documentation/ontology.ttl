@@ -342,7 +342,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://edint.es/def/agenda#organizedBy
 :organizedBy rdf:type owl:ObjectProperty ;
              rdfs:domain :CityEvent ;
-             rdfs:range <http://schema.org/Organization> ;
+             rdfs:range <https://schema.org/Organization> ;
              rdfs:comment "Relación entre el evento y la organización que lo gestiona."@es ,
                           "Relationship between the event and the organization that manages it."@en ;
              rdfs:label "organizadoPor"@es ,
@@ -462,7 +462,7 @@ xsd:time rdf:type rdfs:Datatype .
                               rdfs:range xsd:string ;
                               rdfs:comment "El público al que va dirigido el artículo, es decir, el grupo para el que se creó el artículo."@es ,
                                            "Intended audience for an item, i.e. the group for whom the item was created."@en ;
-                              rdfs:isDefinedBy <http://schema.org/> ;
+                              rdfs:isDefinedBy <https://schema.org/> ;
                               rdfs:label "audience"@en ,
                                          "audiencia"@es .
 
@@ -472,7 +472,7 @@ xsd:time rdf:type rdfs:Datatype .
                            rdfs:domain <https://schema.org/Schedule> ;
                            rdfs:range xsd:string ;
                            rdfs:comment "Defines the day(s) of the week on which a recurring Event takes place. May be specified using either DayOfWeek, or alternatively Text conforming to iCal's syntax for byDay recurrence rules."@en ;
-                           rdfs:isDefinedBy <http://schema.org/> ;
+                           rdfs:isDefinedBy <https://schema.org/> ;
                            rdfs:label "by day"@en .
 
 
@@ -481,7 +481,7 @@ xsd:time rdf:type rdfs:Datatype .
                              rdfs:domain <https://schema.org/Schedule> ;
                              rdfs:range xsd:integer ;
                              rdfs:comment "Defines the month(s) of the year on which a recurring Event takes place. Specified as an Integer between 1-12. January is 1."@en ;
-                             rdfs:isDefinedBy <http://schema.org/> ;
+                             rdfs:isDefinedBy <https://schema.org/> ;
                              rdfs:label "byMonth"@en .
 
 
@@ -509,7 +509,7 @@ xsd:time rdf:type rdfs:Datatype .
                                  rdfs:range xsd:string ;
                                  rdfs:comment "A description of the item."@en ,
                                               "Una descripción del artículo."@es ;
-                                 rdfs:isDefinedBy <http://schema.org/> ;
+                                 rdfs:isDefinedBy <https://schema.org/> ;
                                  rdfs:label "descripción"@es ,
                                             "description"@en .
 
@@ -521,7 +521,7 @@ xsd:time rdf:type rdfs:Datatype .
                               rdfs:range xsd:dateTime ;
                               rdfs:comment "La hora de inicio de la admisión."@es ,
                                            "The time admission will commence."@en ;
-                              rdfs:isDefinedBy <http://schema.org/> ;
+                              rdfs:isDefinedBy <https://schema.org/> ;
                               rdfs:label "hora de apertura"@es ,
                                          "opening time"@en .
 
@@ -533,7 +533,7 @@ xsd:time rdf:type rdfs:Datatype .
                                     rdfs:range xsd:string ;
                                     rdfs:comment "File format type"@en ,
                                                  "Tipo del formato del archivo"@es ;
-                                    rdfs:isDefinedBy <http://schema.org/> ;
+                                    rdfs:isDefinedBy <https://schema.org/> ;
                                     rdfs:label "file format"@en ,
                                                "formato archivo"@es .
 
@@ -549,7 +549,7 @@ xsd:time rdf:type rdfs:Datatype .
                              rdfs:range xsd:dateTime ;
                              rdfs:comment "La fecha y hora de finalización del ente"@es ,
                                           "The end date and time of the item"@en ;
-                             rdfs:isDefinedBy <http://schema.org/> ;
+                             rdfs:isDefinedBy <https://schema.org/> ;
                              rdfs:label "endDate"@en ,
                                         "fecha fin"@es .
 
@@ -572,7 +572,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                                  rdfs:range xsd:string ;
                                  rdfs:comment "An eventStatus of an event represents its status; particularly useful when an event is cancelled or rescheduled."@en ,
                                               "El estado de un evento representa su situación; especialmente útil cuando un evento se cancela o se reprograma."@es ;
-                                 rdfs:isDefinedBy <http://schema.org/> ;
+                                 rdfs:isDefinedBy <https://schema.org/> ;
                                  rdfs:label "estado del evento"@es ,
                                             "event status"@en .
 
@@ -586,7 +586,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                                                          )
                                            ] ;
                                 rdfs:comment "Defines a Date or DateTime during which a scheduled Event will not take place. The property allows exceptions to a Schedule to be specified. If an exception is specified as a DateTime then only the event that would have started at that specific date and time should be excluded from the schedule. If an exception is specified as a Date then any event that is scheduled for that 24 hour period should be excluded from the schedule. This allows a whole day to be excluded from the schedule without having to itemise every scheduled event."@en ;
-                                rdfs:isDefinedBy <http://schema.org/> ;
+                                rdfs:isDefinedBy <https://schema.org/> ;
                                 rdfs:label "exceptDate"@en .
 
 
@@ -596,7 +596,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                            rdfs:range xsd:anyURI ;
                            rdfs:comment "An image of the item."@en ,
                                         "Una imagen del artículo."@es ;
-                           rdfs:isDefinedBy <http://schema.org/> ;
+                           rdfs:isDefinedBy <https://schema.org/> ;
                            rdfs:label "image"@en ,
                                       "imagen"@es .
 
@@ -608,7 +608,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                                          rdfs:range xsd:boolean ;
                                          rdfs:comment "A flag to signal that the item, event, or place is accessible for free."@en ,
                                                       "Una bandera para señalar que el artículo, evento o lugar es accesible de forma gratuita."@es ;
-                                         rdfs:isDefinedBy <http://schema.org/> ;
+                                         rdfs:isDefinedBy <https://schema.org/> ;
                                          rdfs:label "es accesible gratis"@es ,
                                                     "is accessible free"@en .
 
@@ -620,7 +620,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                                              rdfs:range xsd:integer ;
                                              rdfs:comment "El número total de personas que pueden asistir a un evento o local."@es ,
                                                           "The total number of individuals that may attend an event or venue."@en ;
-                                             rdfs:isDefinedBy <http://schema.org/> ;
+                                             rdfs:isDefinedBy <https://schema.org/> ;
                                              rdfs:label "capacidad máxima"@es ,
                                                         "maximun attendee capacity"@en .
 
@@ -631,7 +631,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                           rdfs:range xsd:string ;
                           rdfs:comment "El nombre de un elemento"@es ,
                                        "The name of the item."@en ;
-                          rdfs:isDefinedBy <http://schema.org/> ;
+                          rdfs:isDefinedBy <https://schema.org/> ;
                           rdfs:label "name" .
 
 
@@ -649,7 +649,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                                      rdfs:domain <https://schema.org/Schedule> ;
                                      rdfs:range xsd:duration ;
                                      rdfs:comment "Defines the frequency at which Events will occur according to a schedule. The intervals between events should be defined as a Duration of time."@en ;
-                                     rdfs:isDefinedBy <http://schema.org/> ;
+                                     rdfs:isDefinedBy <https://schema.org/> ;
                                      rdfs:label "repeat frequency"@en .
 
 
@@ -658,7 +658,7 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
                                       rdfs:domain <https://schema.org/Schedule> ;
                                       rdfs:range xsd:string ;
                                       rdfs:comment "Indicates the timezone for which the time(s) indicated in the Schedule are given. The value provided should be among those listed in the IANA Time Zone Database."@en ;
-                                      rdfs:isDefinedBy <http://schema.org/> ;
+                                      rdfs:isDefinedBy <https://schema.org/> ;
                                       rdfs:label "schedule timezone"@en .
 
 
@@ -713,30 +713,6 @@ Note that Event uses startDate/endDate instead of startTime/endTime, even when d
 #################################################################
 #    Classes
 #################################################################
-
-###  http://schema.org/CreativeWork
-<http://schema.org/CreativeWork> rdf:type owl:Class ;
-                                 rdfs:comment "El tipo más genérico de trabajo creativo, que incluye libros, películas, fotografías, programas informáticos, etc."@es ,
-                                              "The most generic kind of creative work, including books, movies, photographs, software programs, etc."@en ;
-                                 rdfs:label "Creative work"@en ,
-                                            "Trabajo creativo"@es .
-
-
-###  http://schema.org/Organization
-<http://schema.org/Organization> rdf:type owl:Class ;
-                                 rdfs:comment "A collection of people organized together into a community or other social, commercial or political structure."@es ,
-                                              "a collection of people organized together into a community or other social, commercial or political structure."@en ;
-                                 rdfs:label "Organización"@es ,
-                                            "Organization"@en .
-
-
-###  http://schema.org/PostalAddress
-<http://schema.org/PostalAddress> rdf:type owl:Class ;
-                                  rdfs:comment "Dirección para envío de correo."@es ,
-                                               "The mailing address."@en ;
-                                  rdfs:label "Dirección postal"@es ,
-                                             "Postal address"@en .
-
 
 ###  http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> rdf:type owl:Class ;
@@ -805,7 +781,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
 
 ###  http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal
 <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> rdf:type owl:Class ;
-                                                                                                           rdfs:subClassOf <http://schema.org/PostalAddress> ;
+                                                                                                           rdfs:subClassOf <https://schema.org/PostalAddress> ;
                                                                                                            rdfs:comment "Dirección postal en España."@es ,
                                                                                                                         "Postal address in Spain."@en ;
                                                                                                            rdfs:label "Dirección postal"@es ,
@@ -922,6 +898,22 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
 
 ###  https://schema.org/Intangible
 <https://schema.org/Intangible> rdf:type owl:Class .
+
+
+###  https://schema.org/Organization
+<https://schema.org/Organization> rdf:type owl:Class ;
+                                  rdfs:comment "A collection of people organized together into a community or other social, commercial or political structure."@es ,
+                                               "a collection of people organized together into a community or other social, commercial or political structure."@en ;
+                                  rdfs:label "Organización"@es ,
+                                             "Organization"@en .
+
+
+###  https://schema.org/PostalAddress
+<https://schema.org/PostalAddress> rdf:type owl:Class ;
+                                   rdfs:comment "Dirección para envío de correo."@es ,
+                                                "The mailing address."@en ;
+                                   rdfs:label "Dirección postal"@es ,
+                                              "Postal address"@en .
 
 
 ###  https://schema.org/Schedule

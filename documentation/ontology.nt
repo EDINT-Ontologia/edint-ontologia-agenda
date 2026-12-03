@@ -304,7 +304,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://edint.es/def/agenda#organizedBy
 <https://edint.es/def/agenda#organizedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://edint.es/def/agenda#organizedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/agenda#CityEvent> .
-<https://edint.es/def/agenda#organizedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://schema.org/Organization> .
+<https://edint.es/def/agenda#organizedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://schema.org/Organization> .
 <https://edint.es/def/agenda#organizedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relación entre el evento y la organización que lo gestiona."@es .
 <https://edint.es/def/agenda#organizedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relationship between the event and the organization that manages it."@en .
 <https://edint.es/def/agenda#organizedBy> <http://www.w3.org/2000/01/rdf-schema#label> "organizadoPor"@es .
@@ -420,7 +420,7 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/audience> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://schema.org/audience> <http://www.w3.org/2000/01/rdf-schema#comment> "El público al que va dirigido el artículo, es decir, el grupo para el que se creó el artículo."@es .
 <https://schema.org/audience> <http://www.w3.org/2000/01/rdf-schema#comment> "Intended audience for an item, i.e. the group for whom the item was created."@en .
-<https://schema.org/audience> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/audience> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/audience> <http://www.w3.org/2000/01/rdf-schema#label> "audience"@en .
 <https://schema.org/audience> <http://www.w3.org/2000/01/rdf-schema#label> "audiencia"@es .
 # 
@@ -429,7 +429,7 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/byDay> <http://www.w3.org/2000/01/rdf-schema#domain> <https://schema.org/Schedule> .
 <https://schema.org/byDay> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://schema.org/byDay> <http://www.w3.org/2000/01/rdf-schema#comment> "Defines the day(s) of the week on which a recurring Event takes place. May be specified using either DayOfWeek, or alternatively Text conforming to iCal's syntax for byDay recurrence rules."@en .
-<https://schema.org/byDay> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/byDay> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/byDay> <http://www.w3.org/2000/01/rdf-schema#label> "by day"@en .
 # 
 # https://schema.org/byMonth
@@ -437,7 +437,7 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/byMonth> <http://www.w3.org/2000/01/rdf-schema#domain> <https://schema.org/Schedule> .
 <https://schema.org/byMonth> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://schema.org/byMonth> <http://www.w3.org/2000/01/rdf-schema#comment> "Defines the month(s) of the year on which a recurring Event takes place. Specified as an Integer between 1-12. January is 1."@en .
-<https://schema.org/byMonth> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/byMonth> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/byMonth> <http://www.w3.org/2000/01/rdf-schema#label> "byMonth"@en .
 # 
 # https://schema.org/byMonthDay
@@ -462,7 +462,7 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#comment> "A description of the item."@en .
 <https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#comment> "Una descripción del artículo."@es .
-<https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#label> "descripción"@es .
 <https://schema.org/description> <http://www.w3.org/2000/01/rdf-schema#label> "description"@en .
 # 
@@ -473,7 +473,7 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/doorTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://schema.org/doorTime> <http://www.w3.org/2000/01/rdf-schema#comment> "La hora de inicio de la admisión."@es .
 <https://schema.org/doorTime> <http://www.w3.org/2000/01/rdf-schema#comment> "The time admission will commence."@en .
-<https://schema.org/doorTime> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/doorTime> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/doorTime> <http://www.w3.org/2000/01/rdf-schema#label> "hora de apertura"@es .
 <https://schema.org/doorTime> <http://www.w3.org/2000/01/rdf-schema#label> "opening time"@en .
 # 
@@ -484,7 +484,7 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/encodingFormat> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://schema.org/encodingFormat> <http://www.w3.org/2000/01/rdf-schema#comment> "File format type"@en .
 <https://schema.org/encodingFormat> <http://www.w3.org/2000/01/rdf-schema#comment> "Tipo del formato del archivo"@es .
-<https://schema.org/encodingFormat> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/encodingFormat> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/encodingFormat> <http://www.w3.org/2000/01/rdf-schema#label> "file format"@en .
 <https://schema.org/encodingFormat> <http://www.w3.org/2000/01/rdf-schema#label> "formato archivo"@es .
 # 
@@ -503,7 +503,7 @@ _:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "La fecha y hora de finalización del ente"@es .
 <https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The end date and time of the item"@en .
-<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#label> "endDate"@en .
 <https://schema.org/endDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha fin"@es .
 # 
@@ -522,7 +522,7 @@ _:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/eventStatus> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://schema.org/eventStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "An eventStatus of an event represents its status; particularly useful when an event is cancelled or rescheduled."@en .
 <https://schema.org/eventStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "El estado de un evento representa su situación; especialmente útil cuando un evento se cancela o se reprograma."@es .
-<https://schema.org/eventStatus> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/eventStatus> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/eventStatus> <http://www.w3.org/2000/01/rdf-schema#label> "estado del evento"@es .
 <https://schema.org/eventStatus> <http://www.w3.org/2000/01/rdf-schema#label> "event status"@en .
 # 
@@ -539,7 +539,7 @@ _:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/
 _:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
 _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
 <https://schema.org/exceptDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Defines a Date or DateTime during which a scheduled Event will not take place. The property allows exceptions to a Schedule to be specified. If an exception is specified as a DateTime then only the event that would have started at that specific date and time should be excluded from the schedule. If an exception is specified as a Date then any event that is scheduled for that 24 hour period should be excluded from the schedule. This allows a whole day to be excluded from the schedule without having to itemise every scheduled event."@en .
-<https://schema.org/exceptDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/exceptDate> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/exceptDate> <http://www.w3.org/2000/01/rdf-schema#label> "exceptDate"@en .
 # 
 # https://schema.org/image
@@ -548,7 +548,7 @@ _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/image> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#anyURI> .
 <https://schema.org/image> <http://www.w3.org/2000/01/rdf-schema#comment> "An image of the item."@en .
 <https://schema.org/image> <http://www.w3.org/2000/01/rdf-schema#comment> "Una imagen del artículo."@es .
-<https://schema.org/image> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/image> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/image> <http://www.w3.org/2000/01/rdf-schema#label> "image"@en .
 <https://schema.org/image> <http://www.w3.org/2000/01/rdf-schema#label> "imagen"@es .
 # 
@@ -559,7 +559,7 @@ _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/isAccessibleForFree> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
 <https://schema.org/isAccessibleForFree> <http://www.w3.org/2000/01/rdf-schema#comment> "A flag to signal that the item, event, or place is accessible for free."@en .
 <https://schema.org/isAccessibleForFree> <http://www.w3.org/2000/01/rdf-schema#comment> "Una bandera para señalar que el artículo, evento o lugar es accesible de forma gratuita."@es .
-<https://schema.org/isAccessibleForFree> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/isAccessibleForFree> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/isAccessibleForFree> <http://www.w3.org/2000/01/rdf-schema#label> "es accesible gratis"@es .
 <https://schema.org/isAccessibleForFree> <http://www.w3.org/2000/01/rdf-schema#label> "is accessible free"@en .
 # 
@@ -570,7 +570,7 @@ _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#comment> "El número total de personas que pueden asistir a un evento o local."@es .
 <https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#comment> "The total number of individuals that may attend an event or venue."@en .
-<https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#label> "capacidad máxima"@es .
 <https://schema.org/maximumAttendeeCapacity> <http://www.w3.org/2000/01/rdf-schema#label> "maximun attendee capacity"@en .
 # 
@@ -580,7 +580,7 @@ _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#comment> "El nombre de un elemento"@es .
 <https://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#comment> "The name of the item."@en .
-<https://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/name> <http://www.w3.org/2000/01/rdf-schema#label> "name" .
 # 
 # https://schema.org/repeatCount
@@ -596,7 +596,7 @@ _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/repeatFrequency> <http://www.w3.org/2000/01/rdf-schema#domain> <https://schema.org/Schedule> .
 <https://schema.org/repeatFrequency> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#duration> .
 <https://schema.org/repeatFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "Defines the frequency at which Events will occur according to a schedule. The intervals between events should be defined as a Duration of time."@en .
-<https://schema.org/repeatFrequency> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/repeatFrequency> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/repeatFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "repeat frequency"@en .
 # 
 # https://schema.org/scheduleTimezone
@@ -604,7 +604,7 @@ _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://schema.org/scheduleTimezone> <http://www.w3.org/2000/01/rdf-schema#domain> <https://schema.org/Schedule> .
 <https://schema.org/scheduleTimezone> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://schema.org/scheduleTimezone> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the timezone for which the time(s) indicated in the Schedule are given. The value provided should be among those listed in the IANA Time Zone Database."@en .
-<https://schema.org/scheduleTimezone> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<https://schema.org/scheduleTimezone> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
 <https://schema.org/scheduleTimezone> <http://www.w3.org/2000/01/rdf-schema#label> "schedule timezone"@en .
 # 
 # https://schema.org/startDate
@@ -661,27 +661,6 @@ _:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # #
 # #################################################################
 # 
-# 
-# http://schema.org/CreativeWork
-<http://schema.org/CreativeWork> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://schema.org/CreativeWork> <http://www.w3.org/2000/01/rdf-schema#comment> "El tipo más genérico de trabajo creativo, que incluye libros, películas, fotografías, programas informáticos, etc."@es .
-<http://schema.org/CreativeWork> <http://www.w3.org/2000/01/rdf-schema#comment> "The most generic kind of creative work, including books, movies, photographs, software programs, etc."@en .
-<http://schema.org/CreativeWork> <http://www.w3.org/2000/01/rdf-schema#label> "Creative work"@en .
-<http://schema.org/CreativeWork> <http://www.w3.org/2000/01/rdf-schema#label> "Trabajo creativo"@es .
-# 
-# http://schema.org/Organization
-<http://schema.org/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "A collection of people organized together into a community or other social, commercial or political structure."@es .
-<http://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "a collection of people organized together into a community or other social, commercial or political structure."@en .
-<http://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organización"@es .
-<http://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organization"@en .
-# 
-# http://schema.org/PostalAddress
-<http://schema.org/PostalAddress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "Dirección para envío de correo."@es .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "The mailing address."@en .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Dirección postal"@es .
-<http://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Postal address"@en .
 # 
 # http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia
 <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#Autonomia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -741,7 +720,7 @@ _:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal
 <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://schema.org/PostalAddress> .
+<http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://schema.org/PostalAddress> .
 <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> <http://www.w3.org/2000/01/rdf-schema#comment> "Dirección postal en España."@es .
 <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> <http://www.w3.org/2000/01/rdf-schema#comment> "Postal address in Spain."@en .
 <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal#DireccionPostal> <http://www.w3.org/2000/01/rdf-schema#label> "Dirección postal"@es .
@@ -835,6 +814,20 @@ _:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://schema.org/Intangible
 <https://schema.org/Intangible> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://schema.org/Organization
+<https://schema.org/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "A collection of people organized together into a community or other social, commercial or political structure."@es .
+<https://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "a collection of people organized together into a community or other social, commercial or political structure."@en .
+<https://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organización"@es .
+<https://schema.org/Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organization"@en .
+# 
+# https://schema.org/PostalAddress
+<https://schema.org/PostalAddress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "Dirección para envío de correo."@es .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#comment> "The mailing address."@en .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Dirección postal"@es .
+<https://schema.org/PostalAddress> <http://www.w3.org/2000/01/rdf-schema#label> "Postal address"@en .
 # 
 # https://schema.org/Schedule
 <https://schema.org/Schedule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
