@@ -14,11 +14,11 @@
      xmlns:vocab="https://w3id.org/widoco/vocab#"
      xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/agenda">
-        <owl:versionIRI rdf:resource="https://edint.es/def/agenda/0.1.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/agenda/0.1.2"/>
         <terms:abstract xml:lang="en">El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de todos los conceptos relacionados con la agenda de eventos culturales, deportivos y sociales de un municipio.</terms:abstract>
         <terms:abstract xml:lang="es">El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de todos los conceptos relacionados con la agenda de eventos culturales, deportivos y sociales de un municipio.</terms:abstract>
-        <terms:bibliographicCitation xml:lang="en">EDINT Event Agenda Ontology. EDINT. Revision: v0.1.1.</terms:bibliographicCitation>
-        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Agenda de Eventos. EDINT. Revisión: v0.1.1.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="en">EDINT Event Agenda Ontology. EDINT. Revision: v0.1.2.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Agenda de Eventos. EDINT. Revisión: v0.1.2.</terms:bibliographicCitation>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-05</terms:created>
         <terms:creator rdf:nodeID="genid1"/>
         <terms:creator rdf:nodeID="genid2"/>
@@ -26,9 +26,9 @@
         <terms:creator rdf:nodeID="genid4"/>
         <terms:description xml:lang="es">La ontología de Agenda representa la agenda de eventos culturales, deportivos y sociales que tienen lugar en el municipio.</terms:description>
         <terms:description xml:lang="en">The Agenda ontology represents the agenda of cultural, sporting and social events that take place in the municipality.</terms:description>
-        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:issued>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:issued>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:modified>
         <terms:publisher rdf:nodeID="genid5"/>
         <terms:replaces rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/cultura-ocio/agenda"/>
         <terms:title xml:lang="en">EDINT Event Agenda Ontology</terms:title>
@@ -38,8 +38,8 @@
         <rdfs:comment>https://edint.es/def/agenda</rdfs:comment>
         <rdfs:label xml:lang="es">Agenda de Eventos</rdfs:label>
         <rdfs:label xml:lang="en">Event Agenda</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-agenda/releases/tag/v0.1.0"/>
-        <owl:versionInfo>0.1.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-agenda/releases/tag/v0.1.1"/>
+        <owl:versionInfo>0.1.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-agenda"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
